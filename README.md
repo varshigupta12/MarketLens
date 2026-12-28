@@ -31,4 +31,19 @@ Optional search account setup (Open research only)
 engine.py defines LangChain tools, specialist nodes and a LangGraph orchestrator. app.py owns the single-session UI and both interrupt/resume decisions. report.py renders escaped HTML. evidence.json contains limited source excerpts, match phrases, editorial summaries and buyer questions from 28 December 2026. Only allowlisted pages are fetched in verification mode. Inspect and update the phrases and claims together after product changes. Verification checks known facts and does not scan for every new announcement. The commercial support screen favors vendors with detailed source coverage. A low score is not evidence of absent capabilities. Prices are examples in their original units.
 
 Keep this app on localhost. Session checkpoints are held in RAM and lost on restart or session reset. No API keys belong in screenshots or submission files.
-See submission/ for the diagram, documentation and sample outputs. Verified.html is the direct-page run. Briefing.* is the offline sample.
+
+## Workflow
+
+```mermaid
+flowchart LR
+  A[Discover competitors] --> B{Review shortlist}
+  B -->|Restart| A
+  B -->|Approve| C[Collect evidence]
+  C --> D[Check claims and flag gaps]
+  D --> E[Compile briefing]
+  E --> F{Review report}
+  F -->|Approve| G[Download locally]
+  F -->|Restart| A
+```
+
+For a reproducible example, choose **Saved evidence** to compare Red Hat, SUSE and Oracle. Inspect the pricing terms and dated news in each profile, then open the Evidence tab to review the underlying excerpts.
