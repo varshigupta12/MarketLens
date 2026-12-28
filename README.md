@@ -1,6 +1,4 @@
 # MarketLens AI
-**Project 3A · Canonical · Enterprise Linux competitive intelligence**
-
 ## Linux quick start
 
 Use Python 3.12 (tested), a browser and internet for the initial package install. On Ubuntu, install python3-venv if your installation lacks venv.
