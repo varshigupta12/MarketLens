@@ -1,0 +1,17 @@
+digraph {
+graph[bgcolor="#fffaf6",pad=.28,nodesep=.35,ranksep=.32]
+node[shape=box,style="rounded,filled",fillcolor="#f8e8db",fontname="DejaVu Sans",fontsize=13,margin=".2,.12",color="#edd2c5",fontcolor="#321b34"]
+edge[color="#9d6656",arrowsize=.65]
+ui[label="Streamlit   /   Company + segment",fillcolor="#351c34",fontcolor=white]
+d[label="Discovery   /   Screen five profiles or search for rivals"]
+r[label="Human review   ·   Approve three or restart",fillcolor="#bb431a",fontcolor=white]
+v[label="Canonical track\nSaved excerpts or vendor refresh"]
+w[label="Open research\nWeb + news search"]
+a[label="Analysis   /   Check phrases or model-selected quotes"]
+o[label="LangGraph orchestrator   /   Assemble cited briefing"]
+h[label="Human approval   ·   Release local downloads",fillcolor="#bb431a",fontcolor=white]
+ui->d->r
+r->v->a
+r->w->a
+a->o->h
+}

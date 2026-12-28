@@ -1,0 +1,200 @@
+{
+  "Canonical": {
+    "price": [
+      "https://ubuntu.com/pricing/pro",
+      [
+        "Server with unlimited VMs $500 per machine per year",
+        "$3,400 full support"
+      ],
+      "Ubuntu Pro lists $500 per server per year with unlimited VMs. The 24/7 full support option lists $3,400.",
+      [
+        "tation $25 per machine per year Server with unlimited VMs $500 per machine per year Personal For up to 5 machines Community up ",
+        "ra support per machine per year $3,400 full support per machine per year Looking for Ubuntu Pro"
+      ]
+    ]
+  },
+  "Red Hat": {
+    "product": "RHEL",
+    "position": [
+      "https://www.redhat.com/en/store/linux-platforms",
+      [
+        "Enterprise Linux Server",
+        "physical systems, in the cloud"
+      ],
+      "One server platform for physical, cloud and virtual deployments.",
+      [
+        "tary operating systems. Red Hat Enterprise Linux Server An easy-to-administer, simple-to-control op",
+        " system that can be deployed on physical systems, in the cloud, or as a guest on the most widely available"
+      ]
+    ],
+    "price": [
+      "https://www.redhat.com/en/store/linux-platforms",
+      [
+        "US$383.90 SKU: RH00005"
+      ],
+      "RHEL Server starts at US$383.90 (RH00005). Confirm support and term.",
+      [
+        "ilable hypervisors. Starting at US$383.90 SKU: RH00005 Buy Red Hat Enterprise Linux Workstation Op"
+      ]
+    ],
+    "features": [
+      "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      [
+        "live kernel patching",
+        "security profiles"
+      ],
+      "Live kernel patching and security profiles.",
+      [
+        "rganization mitigates risk with live kernel patching, security profiles, security standards cert",
+        "risk with live kernel patching, security profiles, security standards certification, and a tr"
+      ]
+    ],
+    "news": [
+      "https://access.redhat.com/kb/3078",
+      [
+        "RHEL 10.3",
+        "2026-11-10"
+      ],
+      "10 Nov 2026 · Red Hat lists RHEL 10.3 as generally available.",
+      [
+        "* redhat-release Kernel Version RHEL 10.3 2026-11-10 2026-11-10 RHBA-2026:97036 6.12.",
+        "elease Kernel Version RHEL 10.3 2026-11-10 2026-11-10 RHBA-2026:97036 6.12.0-264.9.1.e"
+      ]
+    ],
+    "action": "Ask which workloads require RHEL certification before proposing a migration. Pilot Ubuntu on one unconstrained workload."
+  },
+  "SUSE": {
+    "product": "SLES",
+    "position": [
+      "https://www.suse.com/blog/suse-linux-enterprise-server-16.1-is-here/",
+      [
+        "immutable mode",
+        "classic package-based management"
+      ],
+      "SLES serves teams running both immutable and traditionally managed systems.",
+      [
+        "undation: combining a resilient immutable mode with classic package-based management. To s",
+        "a resilient immutable mode with classic package-based management. To simplify operations and reduce complexi"
+      ]
+    ],
+    "price": [
+      "https://www.suse.com/shop/server/",
+      [
+        "Standard Hours of Access 12x5",
+        "1 Year Subscription $ $799.00"
+      ],
+      "One Standard 12×5 listing is $799 for one year. Verify socket and VM selection.",
+      [
+        "sor Type x86-64 ARM POWER IBM Z Standard Hours of Access 12x5 Response Time 2 hours for Severity 1 4 hour",
+        "iption $ $2,157.00 Login to buy 1 Year Subscription $ $799.00 Login to buy 5 Year Subscription $ $1,913.0"
+      ]
+    ],
+    "features": [
+      "https://www.suse.com/shop/server/",
+      [
+        "automated snapshots",
+        "rollback",
+        "Live Patching"
+      ],
+      "Automated snapshots, rollback and live patching.",
+      [
+        " ensuring safer operations with automated snapshots and instant rollback and included Live Patc",
+        "automated snapshots and instant rollback and included Live Patching AI-ready Linux, ",
+        "Enterprise Server Now including Live Patching Truly open, resilient, compliant, and AI-re"
+      ]
+    ],
+    "news": [
+      "https://www.suse.com/blog/suse-linux-enterprise-server-16.1-is-here/",
+      [
+        "November 10, 2026",
+        "SLES 16.1",
+        "real-time, HPC"
+      ],
+      "10 Nov 2026 · SLES 16.1 launched with real-time, HPC and live patching in the standard subscription.",
+      [
+        " more choice for the enterprise November 10, 2026 | By: Miguel Pérez Colino Share Enterprises",
+        ") 16.1 , we bridge that divide. SLES 16.1 provides unique choice in a general-purpose",
+        "omplexity, SLES 16.1 also folds real-time, HPC and truly usable Live Patching capabilities"
+      ]
+    ],
+    "action": "Compare included patching and rollback for a production cluster. Ask whether the team plans to adopt immutable hosts."
+  },
+  "Oracle": {
+    "product": "Oracle Linux",
+    "position": [
+      "https://www.oracle.com/linux/support/",
+      [
+        "traditional, cloud-based, or virtual",
+        "Basic Support"
+      ],
+      "Tiered Linux support across traditional, cloud and virtual infrastructure.",
+      [
+        "is offered in 145 countries for traditional, cloud-based, or virtual environments. Buy Premier Plus Support Buy ",
+        "Support Buy Premier Support Buy Basic Support Oracle Linux Support benefits Tens of thous"
+      ]
+    ],
+    "price": [
+      "https://www.oracle.com/linux/",
+      [
+        "free to download and distribute"
+      ],
+      "Free to download and distribute. Obtain a separate support quote.",
+      [
+        "x Free download Oracle Linux is free to download and distribute. Download Oracle Linux Try Oracle Cloud Fre"
+      ]
+    ],
+    "features": [
+      "https://www.oracle.com/linux/support/",
+      [
+        "Ksplice",
+        "without rebooting. No Yes Yes",
+        "Premier Plus"
+      ],
+      "Reboot-free kernel updates with Ksplice require Premier or Premier Plus in this matrix.",
+      [
+        "Yes Zero-downtime patching with Ksplice Oracle Ksplice updates the Linux operating ",
+        "ng kernel updates using Ksplice without rebooting. No Yes Yes Oracle Linux Automation Manager/Engine Orac",
+        "d, or virtual environments. Buy Premier Plus Support Buy Premier Support Buy Basic Suppo"
+      ]
+    ],
+    "news": [
+      "https://www.oracle.com/linux/",
+      [
+        "September 10, 2026",
+        "lastboot"
+      ],
+      "10 Sep 2026 · Oracle highlighted lastboot for investigating unexpected reboots.",
+      [
+        "y by switching to Oracle Linux. September 10, 2026 Oracle Linux Enhanced Diagnostics: lastboot",
+        "cle Linux Enhanced Diagnostics: lastboot—Analyze the Previous Reboot Srikanth C S, S"
+      ]
+    ],
+    "action": "Request Premier pricing if reboot-free patching is mandatory. Compare it with a supported Ubuntu Pro configuration."
+  },
+  "AlmaLinux": {
+    "product": "AlmaLinux OS",
+    "position": [
+      "https://almalinux.org/",
+      [
+        "community owned and governed"
+      ],
+      "Community-governed enterprise Linux.",
+      [
+        "y the community An Open Source, community owned and governed, forever-free enterprise Linux distribution"
+      ]
+    ]
+  },
+  "Rocky Linux": {
+    "product": "Rocky Linux",
+    "position": [
+      "https://rockylinux.org/",
+      [
+        "open-source enterprise operating system"
+      ],
+      "Community enterprise operating system.",
+      [
+        "ommunity way. Rocky Linux is an open-source enterprise operating system designed to be 100% bug-for-bug compatible "
+      ]
+    ]
+  }
+}

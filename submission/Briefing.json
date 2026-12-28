@@ -1,0 +1,74 @@
+{
+  "Red Hat": {
+    "position": {
+      "text": "One server platform for physical, cloud and virtual deployments.",
+      "url": "https://www.redhat.com/en/store/linux-platforms",
+      "excerpt": "tary operating systems. Red Hat Enterprise Linux Server An easy-to-administer, simple-to-control op …  system that can be deployed on physical systems, in the cloud, or as a guest on the most widely available"
+    },
+    "features": {
+      "text": "Live kernel patching and security profiles.",
+      "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+      "excerpt": "rganization mitigates risk with live kernel patching, security profiles, security standards cert … risk with live kernel patching, security profiles, security standards certification, and a tr"
+    },
+    "price": {
+      "text": "RHEL Server starts at US$383.90 (RH00005). Confirm support and term.",
+      "url": "https://www.redhat.com/en/store/linux-platforms",
+      "excerpt": "ilable hypervisors. Starting at US$383.90 SKU: RH00005 Buy Red Hat Enterprise Linux Workstation Op"
+    },
+    "news": {
+      "text": "10 Nov 2026 · Red Hat lists RHEL 10.3 as generally available.",
+      "url": "https://access.redhat.com/kb/3078",
+      "excerpt": "* redhat-release Kernel Version RHEL 10.3 2026-11-10 2026-11-10 RHBA-2026:97036 6.12. … elease Kernel Version RHEL 10.3 2026-11-10 2026-11-10 RHBA-2026:97036 6.12.0-264.9.1.e"
+    },
+    "action": "Ask which workloads require RHEL certification before proposing a migration. Pilot Ubuntu on one unconstrained workload.",
+    "coverage": 4
+  },
+  "SUSE": {
+    "position": {
+      "text": "SLES serves teams running both immutable and traditionally managed systems.",
+      "url": "https://www.suse.com/blog/suse-linux-enterprise-server-16.1-is-here/",
+      "excerpt": "undation: combining a resilient immutable mode with classic package-based management. To s … a resilient immutable mode with classic package-based management. To simplify operations and reduce complexi"
+    },
+    "features": {
+      "text": "Automated snapshots, rollback and live patching.",
+      "url": "https://www.suse.com/shop/server/",
+      "excerpt": " ensuring safer operations with automated snapshots and instant rollback and included Live Patc … automated snapshots and instant rollback and included Live Patching AI-ready Linux,  … Enterprise Server Now including Live Patching Truly open, resilient, compliant, and AI-re"
+    },
+    "price": {
+      "text": "One Standard 12×5 listing is $799 for one year. Verify socket and VM selection.",
+      "url": "https://www.suse.com/shop/server/",
+      "excerpt": "sor Type x86-64 ARM POWER IBM Z Standard Hours of Access 12x5 Response Time 2 hours for Severity 1 4 hour … iption $ $2,157.00 Login to buy 1 Year Subscription $ $799.00 Login to buy 5 Year Subscription $ $1,913.0"
+    },
+    "news": {
+      "text": "10 Nov 2026 · SLES 16.1 launched with real-time, HPC and live patching in the standard subscription.",
+      "url": "https://www.suse.com/blog/suse-linux-enterprise-server-16.1-is-here/",
+      "excerpt": " more choice for the enterprise November 10, 2026 | By: Miguel Pérez Colino Share Enterprises … ) 16.1 , we bridge that divide. SLES 16.1 provides unique choice in a general-purpose … omplexity, SLES 16.1 also folds real-time, HPC and truly usable Live Patching capabilities"
+    },
+    "action": "Compare included patching and rollback for a production cluster. Ask whether the team plans to adopt immutable hosts.",
+    "coverage": 4
+  },
+  "Oracle": {
+    "position": {
+      "text": "Tiered Linux support across traditional, cloud and virtual infrastructure.",
+      "url": "https://www.oracle.com/linux/support/",
+      "excerpt": "is offered in 145 countries for traditional, cloud-based, or virtual environments. Buy Premier Plus Support Buy  … Support Buy Premier Support Buy Basic Support Oracle Linux Support benefits Tens of thous"
+    },
+    "features": {
+      "text": "Reboot-free kernel updates with Ksplice require Premier or Premier Plus in this matrix.",
+      "url": "https://www.oracle.com/linux/support/",
+      "excerpt": "Yes Zero-downtime patching with Ksplice Oracle Ksplice updates the Linux operating  … ng kernel updates using Ksplice without rebooting. No Yes Yes Oracle Linux Automation Manager/Engine Orac … d, or virtual environments. Buy Premier Plus Support Buy Premier Support Buy Basic Suppo"
+    },
+    "price": {
+      "text": "Free to download and distribute. Obtain a separate support quote.",
+      "url": "https://www.oracle.com/linux/",
+      "excerpt": "x Free download Oracle Linux is free to download and distribute. Download Oracle Linux Try Oracle Cloud Fre"
+    },
+    "news": {
+      "text": "10 Sep 2026 · Oracle highlighted lastboot for investigating unexpected reboots.",
+      "url": "https://www.oracle.com/linux/",
+      "excerpt": "y by switching to Oracle Linux. September 10, 2026 Oracle Linux Enhanced Diagnostics: lastboot … cle Linux Enhanced Diagnostics: lastboot—Analyze the Previous Reboot Srikanth C S, S"
+    },
+    "action": "Request Premier pricing if reboot-free patching is mandatory. Compare it with a supported Ubuntu Pro configuration.",
+    "coverage": 4
+  }
+}
